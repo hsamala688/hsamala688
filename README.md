@@ -1,6 +1,6 @@
 # Hi, I'm Hayden Samala 👋
 
-I'm a student at UCLA studying Mathematics and Computer Science student, building across data engineering, machine learning, and iOS development. Right now I'm working on a production-style NFL analytics pipeline, a multi-agent system that automates health insurance appeal denials, and an iOS cognitive wellness app for geriatric patients.
+I'm a student at UCLA studying Mathematics and Computer Science student, building across data engineering, machine learning, and iOS development. Right now I'm working on a production-style NFL analytics pipeline, a multi-agent system that automates health insurance appeal denials, and an iOS app allowing people to rideshare in California.
 
 ---
 
@@ -25,19 +25,20 @@ What began as a one-off look at Bo Nix's 2024-2025 season grew into a full produ
 
 ---
 
-### 🔨 [Counterclaim](https://github.com/hsamala688/war-room) 🔗
+### 🔨 [Ionocast](https://github.com/hsamala688/ionocast) 🔗
 
-Contributing to a multi-agent AI system that automates health insurance denial appeals. The architecture runs 6 FastAPI microservices coordinated by a Python orchestrator, with the Anthropic Claude API generating appeal content across agents and shared Pydantic schemas holding the contracts together. I also ran a security audit that surfaced PHI in git history, unauthenticated inter-agent endpoints, and missing rate limiting.
+Working collboratively on developing an S2-CNN-based prediction model for the Earth’s TEC (as a uniformly discretized grid) that utilizes SO(2) equivariance for more physically accurate learning.
 
-**Stack:** Python, FastAPI, Anthropic Claude API, Pydantic
+**Stack:** Python, TypeScript, Three.js, React.js, PyIRI, Cloudflare R2 Storage
 
 ---
 
-### 🔨 [NeuroQuest](https://github.com/hsamala688/NeuroQuest-N-Back-Test-Development) 🔗
 
-Co-founding an iOS cognitive wellness app built for geriatric deployment. Written in Swift and SwiftUI with MVVM architecture, Firebase Auth for sign-in, and Cloud Firestore for longitudinal data storage. The test suite covers N-Back, Corsi Block, and a Grocery Memory module inspired by OSPAN, each with adaptive difficulty that tracks across sessions.
+### [Counterclaim](https://github.com/hsamala688/war-room) 🔗
 
-**Stack:** Swift, SwiftUI, Firebase, Cloud Firestore, Xcode
+A multi-agent AI system that automates health insurance denial appeals. The architecture runs 6 FastAPI microservices coordinated by a Python orchestrator, with the Anthropic Claude API generating appeal content across agents and shared Pydantic schemas holding the contracts together. 
+
+**Stack:** Python, FastAPI, Claude API, Pydantic
 
 ---
 
