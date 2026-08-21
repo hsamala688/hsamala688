@@ -23,7 +23,7 @@ What began as a one-off look at Bo Nix's 2024-2025 season grew into a full produ
 
 ---
 
-### [Ionocast](https://github.com/hsamala688/ionocast) -- **[Website](https://www.ionocast.com/)**🔗
+### [Ionocast](https://github.com/hsamala688/ionocast) 🔗 -- [Website](https://www.ionocast.com/) 🔗
 
 Worked collaboratively on developing an S2-CNN-based prediction model for the Earth’s TEC (as a uniformly discretized grid) that utilizes SO(2) equivariance for more physically accurate learning. Completed a live rendering of the earth overlayed with 2 years worth of TEC maps of both actual and predicted model results. Currently working on completing a paper summarizing our work.
 
