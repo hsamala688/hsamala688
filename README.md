@@ -1,62 +1,22 @@
-# Hi, I'm Hayden Samala 👋
+# Hi, I'm Hayden 👋
 
-I'm a student at UCLA studying Mathematics and Computer Science student, building across data engineering, machine learning, and iOS development. Right now I'm working on a production-style NFL analytics pipeline, a multi-agent system that automates health insurance appeal denials, and an iOS app allowing people to rideshare in California.
+I'm a student at UCLA just trying to learn more stuff and build somethings.
 
----
+## Some of the stuff that I have worked on
 
-## What I have built
+**Software Engineering Consultant @ Tixr** — I worked on a team designing an automated feedback pipeline that routes Intercom support tickets per day through the Claude API into a structured Supabase and Notion database. The two-stage design classifies most tickets through a deterministic keyword taxonomy and escalates only low-confidence cases to a Claude fallback, keeping token cost down at high volume. It was pretty cool project and the team we worked were super nice so 10 out of 10 stars.
 
-**Software Engineering Consultant @ Tixr** — Designed an automated feedback pipeline that routes 10K+ Intercom support tickets per day through the Claude API into a structured Supabase and Notion database. A two-stage design classifies most tickets through a deterministic keyword taxonomy and escalates only low-confidence cases to a Claude fallback, keeping token cost down at high volume.
+**Working at Bound** — I am currently working with some of my friends to build a long-distance rideshare iOS app. I am proud to say that we are in the process of forming our LLC! The idea behind it is that a lot of people have planned out trips, but are only carrying themselves and their stuff. This leaves all the extra car seats and space as waste. Bound attempts to utilize this space by allowing riders to essentially book seats on these car rides, allowing the driver to reduce the travel cost by charging the rider for gas and the rider to make the trip and save gas as well. We currently have a [waitlist website](https://www.boundrideshare.com/) up and running, so feel free to join if you are in either Colorado or California! 
 
----
+**[NFL Analytics Pipeline](https://github.com/hsamala688/NFL_Projects)** | **Stack:** Python, DuckDB, dbt, Prefect, XGBoost, scikit-learn, Streamlit, Parquet, Plotly
 
-## What I am working on right now
+I love football and I love Bo Nix so I started with a simple project attempting to figure out how well he was performing. Since then this project has expanded to two repositories and into a full data engineering and ML project. The pipeline ingests NFL play-by-play data via `nflreadpy`, stores it as Parquet, loads it into DuckDB, runs dbt transformations across three model layers, and orchestrates the whole thing with Prefect on a weekly schedule. On top sits a Streamlit dashboard and an XGBoost model that predicts pass completion probability from pre-snap features, then ranks every QB by how far they beat or trail that predicted baseline. Finally, there is a React App setup using FastAPI as the backend being hosted on both Vercel and Render allowing access to an SQL-agent which was setup using Google ADK. With the upcoming season starting soon I am really excited to see what it does and how it performs. Based on it I will try and release the agent to public use but I am poor and credits are expensive so we shall see.
 
-**CTO @ **[Bound](https://www.boundrideshare.com/)**** — Building a long-distance rideshare iOS app in SwiftUI with MVVM, using MapKit and the Google Places API for trip routing and a PostgreSQL/PostGIS model on Supabase for geospatial trip matching. Also built and deployed the marketing site from scratch using Astro.js, Typescript, and Supabase (PostgreSQL).
+**[Ionocast](https://github.com/hsamala688/ionocast) -- [Website](https://www.ionocast.com/)** | **Stack:** Python, TypeScript, Three.js, React.js, PyIRI, Cloudflare R2 Storage
 
+I am working with some of my friends on a S2-CNN-based prediction model for the Earth’s TEC (Total Electron Content). I was responsible for the data engineering + the web development part. Here I made plenty of mistakes ranging from setting up a bunch of random scripts and naming poorly so after a day I forgot what the purpose of them were, to failing to use utc as the date standard and rather defaulted to using MST causing our data to be incorrectly shifted by 6 to 7 😉 hours. Also if I were to describe the shear amount of hand holding that was needed to finally make the website deploy on Cloudflare would almost be impossible. We are still working on the paper and some information on the website is incomplete, but feel free to check it out!
 
-### 🔨 [NFL Analytics Pipeline](https://github.com/hsamala688/NFL_Projects) 🔗
-
-What began as a one-off look at Bo Nix's 2024-2025 season grew into a full production-style data engineering and ML project. The pipeline ingests NFL play-by-play data via `nflreadpy`, stores it as Parquet, loads it into DuckDB, runs dbt transformations across three model layers, and orchestrates the whole thing with Prefect on a weekly schedule. On top sits a Streamlit dashboard and an XGBoost model that predicts pass completion probability from pre-snap features, then ranks every QB by how far they beat or trail that predicted baseline.
-
-**Stack:** Python, DuckDB, dbt, Prefect, XGBoost, scikit-learn, Streamlit, Parquet, Plotly
-
----
-
-### [Ionocast](https://github.com/hsamala688/ionocast) 🔗 -- [Website](https://www.ionocast.com/) 🔗
-
-Worked collaboratively on developing an S2-CNN-based prediction model for the Earth’s TEC (as a uniformly discretized grid) that utilizes SO(2) equivariance for more physically accurate learning. Completed a live rendering of the earth overlayed with 2 years worth of TEC maps of both actual and predicted model results. Currently working on completing a paper summarizing our work.
-
-**Stack:** Python, TypeScript, Three.js, React.js, PyIRI, Cloudflare R2 Storage
-
----
-
-
-### [Counterclaim](https://github.com/hsamala688/war-room) 🔗
-
-A multi-agent AI system that automates health insurance denial appeals. The architecture runs 6 FastAPI microservices coordinated by a Python orchestrator, with the Anthropic Claude API generating appeal content across agents and shared Pydantic schemas holding the contracts together. 
-
-**Stack:** Python, FastAPI, Claude API, Pydantic
-
----
-
-### [Fake News vs Real News (NLP)](https://github.com/hsamala688/Fake-News-Analysis) 🔗
-
-Built with fellow UCLA student Kavin Ramesh for DataRes Fall 2025 Demo Day, and one of two teams selected to present. We trained a RoBERTa-base model and a TF-IDF logistic regression baseline to classify articles as real or fake. The interesting part was diagnosing suspiciously high accuracy and tracing it to data leakage from Reuters byline tags and subject-column artifacts, then correcting the preprocessing to recover honest benchmarks of 95% (logistic regression) and 99.64% (RoBERTa).
-
-**Stack:** NLTK, NumPy, Pandas, HuggingFace Transformers, scikit-learn
-
----
-
-### [California Wildfire Risk Prediction](https://github.com/hsamala688/CaliforniaWildfirePrediction) · [Live App](https://app-wildfire-prediction-gvp5tpcymq2uae4qndccr9.streamlit.app/) 🔗
-
-Led a team of 6 building wildfire risk models on NASA FIRMS satellite hotspot data, Meteostat weather records, and Cal LANDFIRE vegetation layers. We unified those sources into one 800K+ row dataset, trained Logistic Regression and Random Forest models, and shipped a Streamlit dashboard with Seaborn and Matplotlib visualizations to communicate risk to technical and non-technical audiences. Joblib handles model serialization for the deployed app.
-
-**Stack:** scikit-learn, NumPy, Pandas, Streamlit, Joblib, Seaborn, Matplotlib
-
----
-
-## Let's connect
+These are all the projects that I feel good about sharing. Over this past year I have definitely built some stuff (or at least its one way to put it). Some other stuff that I am working on unfortunately cannot have the source code shared for, but I think I might do something to at least share what they are. Anywho feel free to reach out or connect with using any of the means below. 
 
 - [LinkedIn](https://linkedin.com/in/hayden-samala)
 - [GitHub](https://github.com/hsamala688)
